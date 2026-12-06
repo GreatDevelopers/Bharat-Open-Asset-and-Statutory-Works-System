@@ -1,6 +1,6 @@
 # **Software Requirements Specification (SRS)**
 
-# **Bharat Open Asset and Statutory Works System (BOAS-WS)**
+# **Bharat Open Asset and Statutory Works System (BOASWS)**
 
 **Document version:** 2.0\
 **Date:** 6 December 2026\
