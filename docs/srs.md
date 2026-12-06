@@ -35,7 +35,7 @@ However, prevailing BIM implementations frequently rely upon:
 
 Although these approaches have delivered benefits in numerous projects, they do not necessarily represent the most efficient or technically appropriate realisation of the fundamental objectives of BIM.
 
-BOAS-WS shall investigate and implement an alternative architecture in which the asset itself, rather than the authoring application or engineering discipline, constitutes the primary unit of information.
+BOASWS shall investigate and implement an alternative architecture in which the asset itself, rather than the authoring application or engineering discipline, constitutes the primary unit of information.
 
 Existing commercial and open-source BIM practices shall serve as sources of experience and reusable technology, but shall not constitute constraints on fundamental architectural innovation.
 
@@ -49,7 +49,7 @@ It shall enable professionals to work within familiar engineering practices whil
 
 ### **1.3 Mission**
 
-The mission of BOAS-WS shall be to:
+The mission of BOASWS shall be to:
 
 1. Develop core engineering information technology rather than merely reproduce established commercial software workflows.
 2. Establish an open engineering information specification supporting complete parametric modelling and engineering intent.
@@ -64,9 +64,9 @@ The mission of BOAS-WS shall be to:
 
 ### **1.4 Relationship with existing BIM ecosystems**
 
-BOAS-WS shall neither be defined as a replacement for a particular commercial product nor be architecturally constrained by that product's existing practices.
+BOASWS shall neither be defined as a replacement for a particular commercial product nor be architecturally constrained by that product's existing practices.
 
-Applications such as Autodesk Revit, Civil 3D, Bentley products, FreeCAD, Bonsai and other engineering applications may participate in the BOAS-WS ecosystem through documented interfaces.
+Applications such as Autodesk Revit, Civil 3D, Bentley products, FreeCAD, Bonsai and other engineering applications may participate in the BOASWS ecosystem through documented interfaces.
 
 No application shall receive privileged status merely because of its existing market share.
 
@@ -117,7 +117,7 @@ Individual professionals and organisations shall be able to obtain meaningful be
 
 ### **2.3 Openness as a foundational requirement**
 
-The openness of BOAS-WS shall extend beyond the publication of software source code.
+The openness of BOASWS shall extend beyond the publication of software source code.
 
 It shall encompass:
 
@@ -188,9 +188,9 @@ Academic participation shall extend beyond product-specific training to the deve
 
 ## **4. Overall architectural framework**
 
-BOAS-WS shall be developed as a modular engineering information ecosystem, rather than a monolithic application.
+BOASWS shall be developed as a modular engineering information ecosystem, rather than a monolithic application.
 
-## **BOAS-WS reference architecture**
+## **BOASWS reference architecture**
 
 Conceptual architecture. Applications and domain modules operate on a common engineering information foundation.
 
@@ -331,7 +331,7 @@ A verified as-built deviation shall not silently overwrite the historical design
 
 ### **6.1 Objective**
 
-BOAS-WS shall develop an independently implementable Open Engineering Information Specification, provisionally referred to as **OEIS**.
+BOASWS shall develop an independently implementable Open Engineering Information Specification, provisionally referred to as **OEIS**.
 
 The specification shall constitute a core technological deliverable, separate from any reference software application.
 
@@ -723,7 +723,7 @@ Corrections shall be introduced through traceable subsequent transactions.
 
 ### **9.1 Coordination as a native architectural capability**
 
-Multidisciplinary coordination shall be a foundational capability of BOAS-WS, available from the first demonstrable implementation.
+Multidisciplinary coordination shall be a foundational capability of BOASWS, available from the first demonstrable implementation.
 
 It shall not be treated solely as a subsequent activity performed after independent discipline models have been completed.
 
@@ -826,11 +826,11 @@ Expired response periods shall not automatically constitute technical approval u
 
 ### **10.1 Reference authoring environment**
 
-BOAS-WS shall provide or facilitate at least one open-source reference parametric authoring application.
+BOASWS shall provide or facilitate at least one open-source reference parametric authoring application.
 
 The authoring environment shall demonstrate the capabilities of the open engineering information specification.
 
-It shall not become the exclusive means of creating or modifying BOAS-WS-compatible models.
+It shall not become the exclusive means of creating or modifying BOASWS-compatible models.
 
 ### **10.2 Initial authoring capabilities**
 
@@ -1337,7 +1337,7 @@ The system shall support:
 
 ### **17.2 Open rate and measurement libraries**
 
-BOAS-WS shall support the development of reusable, machine-readable Indian rate and measurement libraries.
+BOASWS shall support the development of reusable, machine-readable Indian rate and measurement libraries.
 
 These libraries shall be independently usable by compatible engineering, estimation and contractual applications.
 
@@ -2294,11 +2294,11 @@ Integration mechanisms shall provide error handling, retry management, idempoten
 
 ### **33.1 Objective**
 
-BOAS-WS shall investigate and support integration with existing government engineering, works management and financial systems wherever technically, legally and institutionally feasible.
+BOASWS shall investigate and support integration with existing government engineering, works management and financial systems wherever technically, legally and institutionally feasible.
 
-The existence of an established departmental system shall not require BOAS-WS to duplicate its functionality unnecessarily.
+The existence of an established departmental system shall not require BOASWS to duplicate its functionality unnecessarily.
 
-However, the BOAS-WS core shall remain capable of independent operation where external integration is unavailable.
+However, the BOASWS core shall remain capable of independent operation where external integration is unavailable.
 
 ### **33.2 Target platforms**
 
@@ -2351,7 +2351,7 @@ These findings shall constitute integration discovery inputs, not assumptions of
 
 Where suitable interfaces exist, integration shall be preferred over repeated manual entry.
 
-Where an existing system does not provide accessible interfaces, BOAS-WS shall support appropriate structured exports and controlled reconciliation.
+Where an existing system does not provide accessible interfaces, BOASWS shall support appropriate structured exports and controlled reconciliation.
 
 Unauthorised access, database manipulation or unsupported circumvention of external system controls shall not be permitted.
 
@@ -2369,22 +2369,22 @@ These initiatives may facilitate institutional collaboration without becoming de
 
 ### **33.7 Avoidance of competing authoritative records**
 
-Where BOAS-WS integrates with an existing departmental system, the authoritative responsibility for each category of information shall be explicitly defined.
+Where BOASWS integrates with an existing departmental system, the authoritative responsibility for each category of information shall be explicitly defined.
 
 For example:
 
 | Information                                   | Indicative authoritative responsibility     |
 | --------------------------------------------- | ------------------------------------------- |
-| Engineering intent and parametric information | BOAS-WS asset repository                    |
+| Engineering intent and parametric information | BOASWS asset repository                    |
 | Approved contract record                      | Designated contractual system               |
 | Certified measurement                         | Department-designated measurement authority |
 | Financial sanction                            | Authorised financial or departmental system |
 | Payment execution                             | Authorised financial platform               |
-| Engineering and financial relationship        | BOAS-WS or agreed integration service       |
+| Engineering and financial relationship        | BOASWS or agreed integration service       |
 
 The final allocation shall be determined by the participating organisation.
 
-A single authoritative asset model does not require BOAS-WS to become the sole authoritative database for every unrelated institutional transaction.
+A single authoritative asset model does not require BOASWS to become the sole authoritative database for every unrelated institutional transaction.
 
 # **PART X — ASSET LIFECYCLE MANAGEMENT**
 
@@ -2641,7 +2641,7 @@ Unverified information shall not silently acquire an approved status.
 
 ### **40.1 Deployment options**
 
-BOAS-WS shall support deployment configurations including:
+BOASWS shall support deployment configurations including:
 
 - Individual local installations.
 - Local-area-network installations.
@@ -2665,7 +2665,7 @@ Complete export and migration facilities shall be provided.
 
 ### **40.4 Exit procedures**
 
-Organisations shall be able to discontinue use of a BOAS-WS implementation without losing access to their supported engineering information.
+Organisations shall be able to discontinue use of a BOASWS implementation without losing access to their supported engineering information.
 
 The project shall provide documented migration and archival procedures.
 
@@ -2783,7 +2783,7 @@ A definitive licence combination shall be selected following a structured compat
 
 ## **44. Development philosophy**
 
-BOAS-WS shall follow progressive implementation of a coherent architecture.
+BOASWS shall follow progressive implementation of a coherent architecture.
 
 The project shall avoid both extremes:
 
@@ -3079,7 +3079,7 @@ Unauthorised duplicate billing shall be detected.
 
 ### **49.19 Independent partial adoption**
 
-**AC-19:** A user shall be able to obtain practical measurement, quantity or construction-management benefits without requiring every project participant to use BOAS-WS.
+**AC-19:** A user shall be able to obtain practical measurement, quantity or construction-management benefits without requiring every project participant to use BOASWS.
 
 ### **49.20 Integration independence**
 
@@ -3126,7 +3126,7 @@ Where practicable, equivalent tasks shall be compared using:
 - Conventional paper and spreadsheet procedures.
 - Existing commercial BIM workflows.
 - Existing departmental digital systems.
-- BOAS-WS workflows.
+- BOASWS workflows.
 
 The comparison shall control for project complexity, information requirements, user experience and scope of functionality.
 
@@ -3209,7 +3209,7 @@ Institutional willingness to contribute resources, maintain integrations or pay 
 
 ### **52.1 Governance objectives**
 
-BOAS-WS shall be developed as a sustainable open technological ecosystem rather than a software project dependent upon a single institution, individual or commercial organisation.
+BOASWS shall be developed as a sustainable open technological ecosystem rather than a software project dependent upon a single institution, individual or commercial organisation.
 
 Governance shall protect:
 
@@ -3291,7 +3291,7 @@ Development shall encourage collaboration between:
 
 ### **53.3 Education and research**
 
-BOAS-WS may provide a common platform for undergraduate projects, postgraduate research, doctoral research, consultancy and continuing professional education.
+BOASWS may provide a common platform for undergraduate projects, postgraduate research, doctoral research, consultancy and continuing professional education.
 
 Students shall be able to investigate and contribute to the underlying engineering technology rather than remain exclusively consumers of commercial applications.
 
@@ -3305,7 +3305,7 @@ However, such collaboration shall not confer control over the open specification
 
 ### **54.1 Commercial participation**
 
-The open-source nature of BOAS-WS shall not preclude commercial participation.
+The open-source nature of BOASWS shall not preclude commercial participation.
 
 An ecosystem may develop around:
 
@@ -3372,7 +3372,7 @@ A sustainable maintenance framework shall address:
 | R-10 | Incomplete or inaccurate automated code verification                       | Very high    | Explicit rule scope, independent validation and professional approval                                         |
 | R-11 | Incompatible external engineering applications                             | High         | Partial-update mechanisms, exchange reports and incremental conformance support                               |
 | R-12 | Insufficient source-code maintenance                                       | High         | Open governance, distributed maintainership and sustainable funding                                           |
-| R-13 | New dependency on the BOAS-WS implementation itself                        | High         | Independently implementable specification and competing reference clients                                     |
+| R-13 | New dependency on the BOASWS implementation itself                        | High         | Independently implementable specification and competing reference clients                                     |
 | R-14 | Insufficient cybersecurity                                                 | Very high    | Security-by-design, independent testing and controlled production deployment                                  |
 | R-15 | Institutional resistance                                                   | High         | Voluntary adoption, progressive implementation and demonstrated benefits                                      |
 | R-16 | Inappropriate reliance on automated safety assessments                     | Very high    | Distinct validation states, recorded limitations and explicit professional responsibility                     |
@@ -3383,7 +3383,7 @@ A sustainable maintenance framework shall address:
 
 ## **56. Explicit exclusions and non-objectives**
 
-BOAS-WS shall not be developed primarily to:
+BOASWS shall not be developed primarily to:
 
 - Reproduce the graphical interface or workflows of Autodesk Revit.
 - Replace one proprietary ecosystem with another closed ecosystem.
@@ -3540,7 +3540,7 @@ All applicable user-facing terminology shall remain configurable.
 
 The following comparison describes broad architectural tendencies. Individual commercial products and implementations may support capabilities beyond those indicated.
 
-| Aspect                         | Prevailing federated BIM approach          | Proposed BOAS-WS approach                      |
+| Aspect                         | Prevailing federated BIM approach          | Proposed BOASWS approach                      |
 | ------------------------------ | ------------------------------------------ | ---------------------------------------------- |
 | Primary information unit       | Discipline or application model            | Physical asset                                 |
 | Coordination                   | Federation and reconciliation              | Continuous engineering integration             |
@@ -3559,11 +3559,11 @@ The following comparison describes broad architectural tendencies. Individual co
 | Adoption strategy              | Often software or deliverable driven       | Demonstrable professional benefit              |
 | Institutional objective        | Effective use of BIM technology            | Development and ownership of core technology   |
 
-BOAS-WS shall incorporate useful lessons from existing BIM implementations while remaining free to adopt fundamentally different solutions.
+BOASWS shall incorporate useful lessons from existing BIM implementations while remaining free to adopt fundamentally different solutions.
 
 ## **62. Anticipated outcomes**
 
-Successful implementation of BOAS-WS is expected to establish the foundations for:
+Successful implementation of BOASWS is expected to establish the foundations for:
 
 ### **Engineering outcomes**
 
@@ -3604,7 +3604,7 @@ These outcomes constitute objectives to be established through implementation an
 
 ## **63. Declaration of fundamental intent**
 
-> BOAS-WS shall not merely digitise existing construction procedures, reproduce existing BIM software or replace one vendor with another.
+> BOASWS shall not merely digitise existing construction procedures, reproduce existing BIM software or replace one vendor with another.
 >
 > It shall reconsider the engineering information architecture upon which construction technology is developed.
 >
@@ -3616,7 +3616,7 @@ These outcomes constitute objectives to be established through implementation an
 >
 > The resulting information architecture shall remain open, independently implementable, professionally accountable and capable of continuous improvement.
 >
-> The success of BOAS-WS shall ultimately be demonstrated by its usefulness to engineering professionals, construction organisations and asset owners who choose to adopt it because it offers tangible benefits.
+> The success of BOASWS shall ultimately be demonstrated by its usefulness to engineering professionals, construction organisations and asset owners who choose to adopt it because it offers tangible benefits.
 
 **End of Software Requirements Specification — Version 2.0**
 
@@ -3664,7 +3664,7 @@ Check passed
 
 Professional approval required.
 
-Simulate approval and mergeThis is an illustrative geometry-and-approval simulation, not a working BOAS-WS implementation. The 50 mm clearance is an assumed demonstration rule, not a cited engineering standard. Structural safety and other applicable requirements would require separate verification.
+Simulate approval and mergeThis is an illustrative geometry-and-approval simulation, not a working BOASWS implementation. The 50 mm clearance is an assumed demonstration rule, not a cited engineering standard. Structural safety and other applicable requirements would require separate verification.
 
 If the project can demonstrate this functionality with open parametric information, persistent object identities, independently maintained working copies and controlled semantic merging, it will have established a genuine technological differentiator.
 
@@ -3724,7 +3724,7 @@ Engineering, construction, measurement and Indian statutory workflows.
 
 The first output protects technological independence. The second establishes genuine innovation. The third establishes relevance and economic demand.
 
-If only the third is developed, BOAS-WS may become another construction-management application.
+If only the third is developed, BOASWS may become another construction-management application.
 
 If only the first two are developed, it may remain an academically interesting research project without widespread adoption.
 
